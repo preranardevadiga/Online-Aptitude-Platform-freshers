@@ -1,0 +1,144 @@
+.App {
+  min-height: 100vh;
+  background: #E0E1DD;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #0D1B2A 0%, #1B263B 100%);
+}
+
+.auth-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(13, 27, 42, 0.3);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0D1B2A;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #1B263B;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #778DA9;
+  border-radius: 5px;
+  font-size: 14px;
+  background: #E0E1DD;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #415A77;
+  background: white;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #415A77 0%, #1B263B 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(65, 90, 119, 0.4);
+  background: linear-gradient(135deg, #1B263B 0%, #0D1B2A 100%);
+}
+
+.btn-secondary {
+  background: #778DA9;
+  color: white;
+  margin-top: 10px;
+}
+
+.btn-secondary:hover {
+  background: #415A77;
+}
+
+.btn-success {
+  background: #415A77;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #1B263B;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #c82333;
+}
+
+.error {
+  color: #dc3545;
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8d7da;
+  border-radius: 5px;
+}
+
+.success {
+  color: #155724;
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #d4edda;
+  border-radius: 5px;
+}
+
+.link {
+  text-align: center;
+  margin-top: 20px;
+  color: #415A77;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #1B263B;
+}

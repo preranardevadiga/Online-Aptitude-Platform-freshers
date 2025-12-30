@@ -1,0 +1,24 @@
+LOGO INSTRUCTIONS
+=================
+
+To add your logo to the Aptivise brand in the navbar:
+
+1. Create or obtain a logo image (PNG, SVG, or JPG format)
+2. Recommended size: 30x30 pixels or larger (will be scaled to 30x30)
+3. Save it as "logo.png" in this folder (frontend/public/)
+4. The logo will automatically appear in the navbar next to "Aptivise"
+
+If no logo is found, the navbar will still work perfectly - it just won't show an image.
+
+Current navbar structure:
+[🖼️ Logo] Aptivise
+
+The logo has a bounce animation and will look professional with your brand image!
+
+Supported formats:
+- logo.png (recommended)
+- logo.svg (vector, scales perfectly)
+- logo.jpg (also works)
+
+Note: The image will be displayed at 30px width and height with object-fit: contain
+to maintain aspect ratio.

@@ -1,0 +1,55 @@
+/* 
+ * Quiz Portal - Color Palette Reference
+ * Based on: https://coolors.co/0d1b2a-1b263b-415a77-778da9-e0e1dd
+ */
+
+:root {
+  /* Primary Colors */
+  --color-navy-dark: #0D1B2A;      /* Rich Navy - Primary dark */
+  --color-navy-medium: #1B263B;    /* Deep Blue - Secondary dark */
+  --color-blue-steel: #415A77;     /* Steel Blue - Primary accent */
+  --color-blue-slate: #778DA9;     /* Slate Blue - Secondary accent */
+  --color-gray-light: #E0E1DD;     /* Light Gray - Backgrounds */
+  
+  /* Semantic Colors */
+  --color-primary: var(--color-blue-steel);
+  --color-secondary: var(--color-blue-slate);
+  --color-dark: var(--color-navy-dark);
+  --color-light: var(--color-gray-light);
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #415A77 0%, #1B263B 100%);
+  --gradient-dark: linear-gradient(135deg, #0D1B2A 0%, #1B263B 100%);
+  --gradient-light: linear-gradient(135deg, #E0E1DD 0%, #778DA9 100%);
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(13, 27, 42, 0.1);
+  --shadow-md: 0 5px 15px rgba(13, 27, 42, 0.15);
+  --shadow-lg: 0 10px 30px rgba(65, 90, 119, 0.3);
+  
+  /* Status Colors (keep for alerts) */
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+  --color-warning: #ffc107;
+  --color-info: var(--color-blue-steel);
+}
+
+/* Usage Examples:
+
+.my-element {
+  background: var(--gradient-primary);
+  color: var(--color-light);
+  box-shadow: var(--shadow-md);
+}
+
+.my-button {
+  background: var(--color-primary);
+  color: white;
+}
+
+.my-card {
+  background: var(--color-light);
+  border-left: 4px solid var(--color-primary);
+}
+
+*/
